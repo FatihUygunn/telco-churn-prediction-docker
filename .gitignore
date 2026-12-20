@@ -1,0 +1,6 @@
+Plaintext
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.env

@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: churn_postgres_db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: furfatmet123
+      POSTGRES_DB: proje
+    ports:
+      - "5433:5432"
+    volumes:
+      - churn_pgdata:/var/lib/postgresql/data
+
+volumes:
+  churn_pgdata:
